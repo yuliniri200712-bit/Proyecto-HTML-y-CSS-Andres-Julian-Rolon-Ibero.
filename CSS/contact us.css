@@ -1,0 +1,93 @@
+.contact-section {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-form-card,
+.contact-info-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.contact-form-card h2,
+.contact-info-card h2 {
+    margin-bottom: 20px;
+    color: #2f4f2f;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #6c9f6c;
+    outline: none;
+}
+
+.form-group.error input,
+.form-group.error select,
+.form-group.error textarea {
+    background: #fff1f1;
+}
+
+.form-group.success input,
+.form-group.success select,
+.form-group.success textarea {
+    background: #f5fff5;
+}
+
+.field-message {
+    font-size: 0.9rem;
+    margin-top: -4px;
+}
+
+.contact-info-card h3 {
+    margin-top: 24px;
+    margin-bottom: 10px;
+    color: #2f4f2f;
+}
+
+.contact-info-card p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 850px) {
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-form-card,
+    .contact-info-card {
+        padding: 20px;
+    }
+}

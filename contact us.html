@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Patitas Felices</title>
+    <link rel="stylesheet" href="CSS/contact us.css">
+    <link rel="stylesheet" href="CSS/Banner and footer.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <span class="logo-text">Patitas Felices</span>
+            </div>
+            <nav class="top-nav">
+                <a href="index.html" class="nav-button">Inicio</a>
+                <a href="contact us.html" class="nav-button">Contáctanos</a>
+                <a href="adopt.html" class="nav-button">Adopta</a>
+                <a href="meet us.html" class="nav-button">Conócenos</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">Formulario de contacto</p>
+            <h1>Contáctanos</h1>
+            <p>Envía tu consulta sobre adopción, donación o voluntariado. También puedes usar los datos directos y redes
+                sociales.</p>
+        </div>
+        <div class="carousel">
+            <div class="carousel-slide slide1"><img src="IMAGES 4/ATENCION AL CLIENTE 1.png" alt="Imagen de carrusel 1">
+            </div>
+            <div class="carousel-slide slide2"><img src="IMAGES 4/ATENCION AL CLIENTE 2.png" alt="Imagen de carrusel 2">
+            </div>
+            <div class="carousel-slide slide3"><img src="IMAGES 4/ATENCION AL CLIENTE 3.png" alt="Imagen de carrusel 3">
+            </div>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <section class="contact-section">
+            <div class="contact-form-card">
+                <h2>Formulario de contacto</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="name">Nombre *</label>
+                        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Apellidos *</label>
+                        <input type="text" id="lastname" name="lastname" placeholder="Tus apellidos" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">Ciudad *</label>
+                        <input type="text" id="city" name="city" placeholder="Ciudad" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Opcional">
+                    </div>
+                    <div class="form-group">
+                        <label for="topic">Tipo de consulta *</label>
+                        <select id="topic" name="topic" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="adopcion">Adopción</option>
+                            <option value="donacion">Donación</option>
+                            <option value="voluntariado">Voluntariado</option>
+                            <option value="informacion">Información general</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje *</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Escribe tu consulta"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="button">Enviar</button>
+                </form>
+            </div>
+
+            <div class="contact-info-card">
+                <h2>Contacto directo</h2>
+                <p><strong>Correo:</strong> patitasfelices@gmail.com</p>
+                <p><strong>Teléfono:</strong> +57 300 224 3466</p>
+                <p><strong>Dirección:</strong> Calle 13 # 2e-95, Cucuta, Colombia</p>
+                <h3>Redes sociales</h3>
+                <p>Facebook / Instagram / Twitter</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-left">
+            <p class="footer-title">Patitas Felices</p>
+            <p>© 2026 Patitas Felices</p>
+        </div>
+        <div class="footer-right">
+            <p>patitasfelices@gmail.com</p>
+            <p>Desarrollado por <a href="#">Estudiante de Campusland</a></p>
+        </div>
+    </footer>
+</body>
+
+</html>
